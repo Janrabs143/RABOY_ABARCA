@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Name Suggestion Generators</title>
+
+    <style>
+        /* GLOBAL */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #6a5acd, #836fff, #a08bff);
+            min-height: 100vh;
+            padding-bottom: 50px;
+            color: #fff;
+            background-size: cover;
+        }
+
+        /* HERO */
+        .hero {
+            text-align: center;
+            padding: 120px 20px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            margin-bottom: 10px;
+            text-shadow: 0 3px 8px rgba(0,0,0,0.3);
+        }
+
+        .hero p {
+            font-size: 22px;
+            opacity: 0.95;
+        }
+
+        .hero button {
+            margin-top: 25px;
+            padding: 15px 40px;
+            font-size: 18px;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            background: rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(10px);
+            color: white;
+            box-shadow: 0 4px 15px rgba(255,255,255,0.2);
+            transition: 0.3s;
+        }
+
+        .hero button:hover {
+            background: rgba(255,255,255,0.4);
+            transform: translateY(-3px);
+        }
+
+        /* CATEGORIES */
+        .categories {
+            padding: 50px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .categories h2 {
+            text-align: center;
+            font-size: 34px;
+            margin-bottom: 30px;
+            text-shadow: 0 3px 8px rgba(0,0,0,0.3);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        /* GLASSMORPHISM CARD */
+        .card {
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            background: rgba(255,255,255,0.18);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+            border: 1px solid rgba(255,255,255,0.35);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+        }
+
+        .icon {
+            font-size: 45px;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+
+        a {
+            text-decoration: none;
+            color: white;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* FOOTER */
+        footer {
+            margin-top: 60px;
+            padding: 20px;
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(8px);
+            text-align: center;
+            color: white;
+            border-top: 1px solid rgba(255,255,255,0.3);
+        }
+    </style>
+
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h1>Name Suggestion Generators</h1>
+        <p>Find meaningful, creative, and beautiful name ideas instantly.</p>
+        <button>Start Generating</button>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="categories">
+        <h2>Select a Name Generator</h2>
+        <div class="grid">
+
+            <!-- Boy -->
+            <a href="boy.html">
+            <div class="card">
+                <div class="icon">👦</div>
+                <h3>Boy Name Generator</h3>
+                <p>Strong, modern, and meaningful name ideas for boys.</p>
+            </div>
+            </a>
+
+            <!-- Girl -->
+            <a href="girl.html">
+            <div class="card">
+                <div class="icon">👧</div>
+                <h3>Girl Name Generator</h3>
+                <p>Elegant, cute, and timeless girl name suggestions.</p>
+            </div>
+            </a>
+
+            <!-- Biblical -->
+            <a href="biblical.html">
+            <div class="card">
+                <div class="icon">📜</div>
+                <h3>Biblical Name Generator</h3>
+                <p>Faith-based name ideas inspired by biblical history.</p>
+            </div>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2025 Name Suggestion Generators — All Rights Reserved
+    </footer>
+
+</body>
+</html>
